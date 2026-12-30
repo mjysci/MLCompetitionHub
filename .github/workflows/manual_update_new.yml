@@ -17,20 +17,18 @@ jobs:
       mail_password: ${{ secrets.mail_password }}
 
     steps:
-      - uses: actions/checkout@v1
+      - uses: actions/checkout@v4
 
-      - name: set up python 3.12
-        uses: actions/setup-python@v1
+      - name: install uv
+        uses: astral-sh/setup-uv@v6
         with:
-          python-version: "3.12"
+          enable-cache: true
 
       - name: install dependencies
-        run: |
-          python -m pip install --upgrade pip
-          pip install -r requirements.txt
+        run: uv sync --locked --no-install-project
 
       - name: schedule update new competition
-        run: python update.py manual
+        run: uv run --no-sync python update.py manual
 
       - name: commit
         run: |
