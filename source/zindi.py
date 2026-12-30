@@ -17,7 +17,7 @@ def get_data():
     for competition in competitions:
         # 必须字段
         name = competition['title']
-        description = competition['subtitle']
+        description = ''
         url = 'https://zindi.africa/competitions/' + str(competition['id'])
 
         FORMAT = "%Y-%m-%dT%H:%M:%S.%fZ"

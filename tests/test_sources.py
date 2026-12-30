@@ -11,12 +11,10 @@ REPO_ROOT = Path(__file__).resolve().parents[1]
 ACTIVE_SOURCES = [
     "aistudio",
     "biendata",
-    "datafountain",
     "dcic",
     "dcjingsai",
     "kaggle",
     "kesci",
-    "signate",
     "tianchi",
     "zindi",
 ]

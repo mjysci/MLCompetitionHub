@@ -52,7 +52,7 @@ for _, module_name, _ in pkgutil.iter_modules(['source']):
     '''
     if module_name in [
             'futurelab', 'flyai', 'huaweicloud', 'dianshi', 'turingtopia',
-            'nishika', 'yanxishe'
+            'nishika', 'yanxishe', 'datafountain', 'signate'
     ]:
         continue
 
