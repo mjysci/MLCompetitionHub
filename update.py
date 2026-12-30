@@ -51,7 +51,8 @@ for _, module_name, _ in pkgutil.iter_modules(['source']):
     turingtopia: 2022.1.31 图灵联邦无法访问此网站
     '''
     if module_name in [
-            'futurelab', 'flyai', 'huaweicloud', 'dianshi', 'turingtopia'
+            'futurelab', 'flyai', 'huaweicloud', 'dianshi', 'turingtopia',
+            'nishika', 'yanxishe'
     ]:
         continue
 
