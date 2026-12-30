@@ -1,0 +1,23 @@
+[project]
+name = "mlcompetitionhub"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "MA Junyi", email = "mjysci@live.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "cssselect==1.6.0",
+    "jinja2==3.1.6",
+    "lxml==6.1.3",
+    "python-dotenv==1.2.4",
+    "requests==2.34.2",
+]
+
+[project.scripts]
+mlcompetitionhub = "mlcompetitionhub:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
