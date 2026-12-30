@@ -1,6 +1,6 @@
 from datetime import datetime, timedelta
 
-import requests
+from curl_cffi import requests
 
 PLATFORM_NAME = 'ZINDI'
 
@@ -8,7 +8,7 @@ PLATFORM_NAME = 'ZINDI'
 def get_data():
     url = 'https://api.zindi.africa/v1/competitions?page=0&per_page=20&kind=competition&active=1&reward=prize'
 
-    response = requests.get(url=url)
+    response = requests.get(url=url, impersonate="chrome", timeout=30)
     content = response.json()
     competitions = content['data']
 

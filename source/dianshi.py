@@ -1,6 +1,6 @@
 from datetime import datetime
 
-import requests
+from curl_cffi import requests
 
 PLATFORM_NAME = '百度点石'
 
@@ -8,7 +8,7 @@ PLATFORM_NAME = '百度点石'
 def get_data():
     url = 'https://dianshi.bce.baidu.com/gemstone/competitionslist?type=-1'
 
-    response = requests.get(url)
+    response = requests.get(url, impersonate="chrome", timeout=30)
     content = response.json()
     competitions = content['data']
 

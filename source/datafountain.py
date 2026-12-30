@@ -1,6 +1,6 @@
 from datetime import datetime, timedelta
 
-import requests
+from curl_cffi import requests
 
 PLATFORM_NAME = 'DataFountain'
 
@@ -8,7 +8,7 @@ PLATFORM_NAME = 'DataFountain'
 def get_data():
     url = 'https://www.datafountain.cn/api/competitions?search=&state=in_service&type=1&page=1&per_page=30&sort=latest&raceid=all'
 
-    response = requests.get(url=url)
+    response = requests.get(url=url, impersonate="chrome", timeout=30)
     content = response.json()
     competitions = content['cmpt']['competitions']
 

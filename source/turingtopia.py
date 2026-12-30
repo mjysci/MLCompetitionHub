@@ -1,7 +1,7 @@
 import json
 from datetime import datetime, timedelta
 
-import requests
+from curl_cffi import requests
 
 PLATFORM_NAME = '图灵联邦'
 
@@ -19,7 +19,11 @@ def get_data():
     }
 
     headers = {'Content-Type': 'application/json'}
-    response = requests.post(url=url, data=json.dumps(data), headers=headers)
+    response = requests.post(url=url,
+                             data=json.dumps(data),
+                             headers=headers,
+                             impersonate="chrome",
+                             timeout=30)
     content = response.json()
     competitions = content['data']['competitionList']
 

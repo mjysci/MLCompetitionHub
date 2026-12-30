@@ -1,6 +1,6 @@
 from datetime import datetime
 
-import requests
+from curl_cffi import requests
 
 PLATFORM_NAME = '华为云大赛（人工智能赛）'
 
@@ -8,7 +8,7 @@ PLATFORM_NAME = '华为云大赛（人工智能赛）'
 def get_data():
     url = 'https://competition.huaweicloud.com/competition/v1/categoryId/10001/competions?trackId=107&page_index=1&page_size=10&status=all'
 
-    response = requests.get(url=url)
+    response = requests.get(url=url, impersonate="chrome", timeout=30)
     content = response.json()
     competitions = content['result']['results']
 

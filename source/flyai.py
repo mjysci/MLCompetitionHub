@@ -1,6 +1,6 @@
 from datetime import datetime
 
-import requests
+from curl_cffi import requests
 from lxml import etree
 
 PLATFORM_NAME = 'FlyAI'
@@ -9,7 +9,7 @@ PLATFORM_NAME = 'FlyAI'
 def get_data():
     url = 'https://www.flyai.com/'
 
-    response = requests.get(url=url)
+    response = requests.get(url=url, impersonate="chrome", timeout=30)
     html = response.text
     html = etree.HTML(html)
     css_list = html.cssselect('div.pro_box a.project.challage_itemInfo')
@@ -26,7 +26,7 @@ def get_data():
         url = info.attrib['href'].strip()
         description = info.cssselect('div.describe')[0].text.strip()
 
-        response = requests.get(url=url)
+        response = requests.get(url=url, impersonate="chrome", timeout=30)
         html = response.text
         html = etree.HTML(html)
         time = html.cssselect(

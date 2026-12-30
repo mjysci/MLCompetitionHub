@@ -1,6 +1,6 @@
 from datetime import datetime, timedelta
 
-import requests
+from curl_cffi import requests
 
 PLATFORM_NAME = 'heywhale和鲸（Kesci）'
 
@@ -8,7 +8,7 @@ PLATFORM_NAME = 'heywhale和鲸（Kesci）'
 def get_data():
     url = 'https://www.heywhale.com/v2/api/competitionsCommunity?perPage=12&page=1&excludeDetailType=WORKSHOP,TRAINING_CAMP,EXERCISE_DATA_ANALYSIS,EXERCISE_ALGORITHM,OTHER&Status=1'
 
-    response = requests.get(url=url)
+    response = requests.get(url=url, impersonate="chrome", timeout=30)
     content = response.json()
     competitions = content['data']
 

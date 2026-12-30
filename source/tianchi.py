@@ -1,7 +1,7 @@
 import json
 from datetime import datetime
 
-from requests import request
+from curl_cffi import requests
 
 PLATFORM_NAME = '天池'
 
@@ -14,7 +14,11 @@ def get_data():
         "Mozilla/5.0 (Windows; U; Windows NT 5.1; zh-CN; rv:1.9.1.6) "
     }
 
-    response = request(method='GET', url=url, headers=headers)
+    response = requests.request(method='GET',
+                                url=url,
+                                headers=headers,
+                                impersonate="chrome",
+                                timeout=30)
     content = response.json()
     competitions = content['data']['list']
 

@@ -1,4 +1,4 @@
-requests==2.34.2
+curl_cffi==0.18.0
 jinja2==3.1.6
 cssselect==1.6.0
 lxml==6.1.3

@@ -1,6 +1,6 @@
 from datetime import datetime, timedelta
 
-import requests
+from curl_cffi import requests
 
 PLATFORM_NAME = 'DCIC 数字中国创新大赛'
 
@@ -13,7 +13,7 @@ def get_data():
     for raceId in range(10, 20):
         url = f'https://www.dcic-china.com/api/competitions?search=&type=0&tagCode=&indCode=&page=1&per_page=10&sort=default&raceId={raceId}'
 
-        response = requests.get(url=url)
+        response = requests.get(url=url, impersonate="chrome", timeout=30)
         content = response.json()
         competitions = content['cmpt']['competitions']
 

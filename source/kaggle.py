@@ -1,14 +1,16 @@
 import json
 from datetime import datetime, timedelta
 
-import requests
+from curl_cffi import requests
 
 PLATFORM_NAME = 'Kaggle'
 
 
 def get_data():
-    session = requests.session()
-    session.get('https://www.kaggle.com/competitions')
+    session = requests.Session()
+    session.get('https://www.kaggle.com/competitions',
+                impersonate="chrome",
+                timeout=30)
     token = session.cookies.get_dict()['XSRF-TOKEN']
 
     url = 'https://www.kaggle.com/api/i/competitions.CompetitionService/ListCompetitions'
@@ -29,7 +31,11 @@ def get_data():
 
     headers = {'x-xsrf-token': token}
 
-    response = session.post(url=url, data=json.dumps(data), headers=headers)
+    response = session.post(url=url,
+                            data=json.dumps(data),
+                            headers=headers,
+                            impersonate="chrome",
+                            timeout=30)
 
     content = response.json()
     competitions = content['competitions']

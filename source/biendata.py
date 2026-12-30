@@ -1,6 +1,6 @@
 from datetime import datetime, timedelta
 
-import requests
+from curl_cffi import requests
 from lxml import etree
 
 PLATFORM_NAME = 'biendata'
@@ -9,7 +9,7 @@ PLATFORM_NAME = 'biendata'
 def get_data():
     url = 'https://www.biendata.xyz/competition/'
 
-    response = requests.get(url=url)
+    response = requests.get(url=url, impersonate="chrome", timeout=30)
     html = response.text
 
     html = etree.HTML(html)

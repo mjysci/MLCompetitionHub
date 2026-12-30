@@ -1,7 +1,7 @@
 from datetime import datetime, timedelta
 from urllib import parse
 
-import requests
+from curl_cffi import requests
 
 PLATFORM_NAME = 'AI Studio'
 
@@ -16,7 +16,9 @@ def get_data():
     headers = {'Content-Type': 'application/x-www-form-urlencoded'}
     response = requests.post(url=url,
                              data=parse.urlencode(data),
-                             headers=headers)
+                             headers=headers,
+                             impersonate="chrome",
+                             timeout=30)
     content = response.json()
     competitions = content['result']['data']
 

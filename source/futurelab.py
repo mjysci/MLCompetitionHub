@@ -1,4 +1,4 @@
-import requests
+from curl_cffi import requests
 from lxml import etree
 
 PLATFORM_NAME = 'AI FUTURELAB'
@@ -7,7 +7,7 @@ PLATFORM_NAME = 'AI FUTURELAB'
 def get_data():
     url = 'https://ai.futurelab.tv/contest/all'
 
-    response = requests.get(url=url)
+    response = requests.get(url=url, impersonate="chrome", timeout=30)
     html = response.text
     html = etree.HTML(html)
     css_list = html.cssselect('#contest-ul1 > li')

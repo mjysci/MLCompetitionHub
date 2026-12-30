@@ -1,7 +1,7 @@
 import json
 from datetime import datetime
 import re
-import requests
+from curl_cffi import requests
 from lxml import etree
 
 PLATFORM_NAME = 'SIGNATE'
@@ -10,7 +10,7 @@ PLATFORM_NAME = 'SIGNATE'
 def get_data():
     url = 'https://signate.jp/competitions/'
 
-    response = requests.get(url=url)
+    response = requests.get(url=url, impersonate="chrome", timeout=30)
     html = response.text
 
     html = etree.HTML(html)

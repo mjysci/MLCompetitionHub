@@ -1,6 +1,6 @@
 from datetime import datetime
 
-import requests
+from curl_cffi import requests
 
 PLATFORM_NAME = 'DC竞赛'
 
@@ -22,7 +22,7 @@ def parse_competition(competition):
 def get_data():
     url = 'https://challenge.datacastle.cn/v3/api/common/cmpt/getCmptListES.json?keword=&orderType=&type=&state=&page=1&pageSize=10'
 
-    response = requests.get(url=url)
+    response = requests.get(url=url, impersonate="chrome", timeout=30)
     content = response.json()
     competitions = content['data']['map']['list']
 
