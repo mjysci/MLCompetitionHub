@@ -1,10 +1,9 @@
 import copy
-import email
 import json
 import xml.etree.ElementTree as ET
 from datetime import datetime
 
-from actions import json_main, json_new, mail, markdown_main, markdown_new, rss, zlink
+from actions import json_main, json_new, markdown_main, markdown_new, rss, zlink
 
 
 def test_json_main_formats_times_and_does_not_mutate_input(workspace, sample_datas):
@@ -148,68 +147,3 @@ def test_zlink_appends_new_urls_once(workspace, sample_datas):
         "https://example.com/gamma\n"
     )
     assert second == first
-
-
-def test_mail_does_nothing_when_no_competition_is_new(workspace, sample_datas, monkeypatch):
-    (workspace / "urls.txt").write_text(
-        "https://example.com/alpha\n"
-        "https://example.com/beta\n"
-        "https://example.com/gamma\n",
-        encoding="utf-8",
-    )
-
-    def unexpected_smtp(*args, **kwargs):
-        raise AssertionError("SMTP should not be used")
-
-    monkeypatch.setattr(mail.smtplib, "SMTP_SSL", unexpected_smtp)
-
-    mail.generate(sample_datas)
-
-
-def test_mail_sends_new_competitions_to_configured_recipients(
-    workspace, sample_datas, monkeypatch
-):
-    (workspace / "urls.txt").write_text(
-        "https://example.com/beta\n", encoding="utf-8"
-    )
-    (workspace / "mails.txt").write_text(
-        "reader@example.com\n", encoding="utf-8"
-    )
-    monkeypatch.setenv("mail_server", "smtp.example.com")
-    monkeypatch.setenv("mail_port", "465")
-    monkeypatch.setenv("mail_username", "sender@example.com")
-    monkeypatch.setenv("mail_password", "secret")
-    monkeypatch.setenv("mail_sender", "sender@example.com")
-
-    sent = {}
-
-    class FakeSMTP:
-        def __init__(self, server, port):
-            sent["server"] = server
-            sent["port"] = port
-
-        def login(self, username, password):
-            sent["login"] = (username, password)
-
-        def sendmail(self, sender, receivers, body):
-            sent["sender"] = sender
-            sent["receivers"] = receivers
-            sent["body"] = body
-
-    monkeypatch.setattr(mail.smtplib, "SMTP_SSL", FakeSMTP)
-
-    mail.generate(sample_datas)
-
-    assert sent["server"] == "smtp.example.com"
-    assert sent["port"] == "465"
-    assert sent["login"] == ("sender@example.com", "secret")
-    assert sent["sender"] == "sender@example.com"
-    assert sent["receivers"] == ["sender@example.com", "reader@example.com"]
-
-    message = email.message_from_string(sent["body"])
-    assert message["From"] == "sender@example.com"
-    assert message["To"] == "sender@example.com,reader@example.com"
-    body = message.get_payload(decode=True).decode("utf-8")
-    assert "Comp Alpha" in body
-    assert "Comp Gamma" in body
-    assert "Comp Beta" not in body

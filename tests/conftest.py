@@ -88,6 +88,5 @@ def pytest_terminal_summary(terminalreporter, exitstatus, config):
 def workspace(tmp_path, monkeypatch):
     (tmp_path / "docs" / "competition").mkdir(parents=True)
     (tmp_path / "urls.txt").write_text("", encoding="utf-8")
-    (tmp_path / "mails.txt").write_text("", encoding="utf-8")
     monkeypatch.chdir(tmp_path)
     return tmp_path

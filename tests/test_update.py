@@ -13,7 +13,6 @@ ACTION_NAMES = [
     "rss",
     "json_new",
     "markdown_new",
-    "mail",
     "zlink",
 ]
 
@@ -106,7 +105,6 @@ def run_update(project, mode):
                 "rss",
                 "json_new",
                 "markdown_new",
-                "mail",
                 "zlink",
             ],
         ),

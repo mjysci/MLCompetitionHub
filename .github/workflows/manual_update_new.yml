@@ -9,13 +9,6 @@ jobs:
     runs-on: ubuntu-24.04
     if: github.event.repository.owner.id == github.event.sender.id
 
-    env:
-      mail_server: ${{ secrets.mail_server }}
-      mail_port: ${{ secrets.mail_port }}
-      mail_username: ${{ secrets.mail_username }}
-      mail_sender: ${{ secrets.mail_sender }}
-      mail_password: ${{ secrets.mail_password }}
-
     steps:
       - uses: actions/checkout@v4
 

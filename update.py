@@ -39,12 +39,12 @@ def main():
     if mode == 'schedule':
         mode_actions = [
             'json_main', 'markdown_main', 'rss', 'json_new', 'markdown_new',
-            'mail', 'zlink'
+            'zlink'
         ]
-    # 更新代码，只更新主体，不更新新上线，不发送邮件
+    # 更新代码，只更新主体，不更新新上线
     elif mode == 'update_code':
         mode_actions = ['json_main', 'markdown_main', 'rss']
-    # 手动更新，需先删除 urls.txt 新增的比赛网址，不发送邮件
+    # 手动更新，需先删除 urls.txt 新增的比赛网址
     elif mode == 'manual':
         mode_actions = [
             'json_main', 'markdown_main', 'rss', 'json_new', 'markdown_new',
