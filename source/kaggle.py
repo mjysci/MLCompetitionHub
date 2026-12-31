@@ -43,8 +43,8 @@ def get_data():
     data = {'name': PLATFORM_NAME}
     cps = []
     for competition in competitions:
-        if 'rewardTypeName' not in competition or competition[
-                'rewardTypeName'] != 'USD':
+        reward = competition.get('reward') or {}
+        if reward.get('id') != 'USD':
             continue
 
         # 必须字段
@@ -52,16 +52,16 @@ def get_data():
         url = 'https://www.kaggle.com/c/' + competition['competitionName']
         description = competition['briefDescription']
 
-        deadline = competition['deadline']
-        FORMAT = "%Y-%m-%dT%H:%M:%SZ"
-        deadline = datetime.strptime(deadline, FORMAT) + timedelta(hours=8)
+        deadline = datetime.fromisoformat(
+            competition['deadline'].replace('Z', '+00:00')
+        ).replace(tzinfo=None) + timedelta(hours=8)
 
-        start_time = competition['dateEnabled']
-        FORMAT = "%Y-%m-%dT%H:%M:%S.%fZ"
-        start_time = datetime.strptime(start_time, FORMAT) + timedelta(hours=8)
+        start_time = datetime.fromisoformat(
+            competition['dateEnabled'].replace('Z', '+00:00')
+        ).replace(tzinfo=None) + timedelta(hours=8)
 
-        reward = str(competition['rewardQuantity']
-                     ) + ' ' + competition['rewardTypeName']
+        reward_quantity = reward.get('quantity')
+        reward = f'{reward_quantity} {reward["id"]}'
 
         cp = {
             'name': name,

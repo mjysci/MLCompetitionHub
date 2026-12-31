@@ -73,6 +73,17 @@ def sample_datas():
     ]
 
 
+def pytest_terminal_summary(terminalreporter, exitstatus, config):
+    results = getattr(config, "_live_source_results", None)
+    if not results:
+        return
+    terminalreporter.write_line("")
+    terminalreporter.write_line("| Source | Result |")
+    terminalreporter.write_line("|---|---|")
+    for module_name, result in results.items():
+        terminalreporter.write_line(f"| `{module_name}` | {result} |")
+
+
 @pytest.fixture
 def workspace(tmp_path, monkeypatch):
     (tmp_path / "docs" / "competition").mkdir(parents=True)

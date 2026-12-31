@@ -1,3 +1,4 @@
+import re
 import shutil
 import subprocess
 import sys
@@ -18,7 +19,16 @@ ACTION_NAMES = [
 
 
 def build_project(tmp_path):
-    shutil.copy(REPO_ROOT / "update.py", tmp_path / "update.py")
+    update_path = tmp_path / "update.py"
+    update_text = (REPO_ROOT / "update.py").read_text(encoding="utf-8")
+    update_text = re.sub(
+        r"active_sources = \[[^\]]*\]",
+        "active_sources = ['good', 'broken']",
+        update_text,
+        count=1,
+        flags=re.DOTALL,
+    )
+    update_path.write_text(update_text, encoding="utf-8")
 
     source_dir = tmp_path / "source"
     source_dir.mkdir()
