@@ -6,6 +6,4 @@
 ## 订阅
 
 ### RSS 订阅
-地址：https://logicjake.github.io/MLCompetitionHub/rss.xml
-### 公众号订阅
-![](http://pic.logicjake.xyz/qrcode_wechat.jpg)
+地址：https://mlcompetitionhub.mjyai.com/rss.xml

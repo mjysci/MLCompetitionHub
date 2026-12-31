@@ -1,0 +1,6 @@
+{
+  "name": "mlcompetitionhub",
+  "compatibility_date": "2026-12-31",
+  "assets": { "directory": "./docs" },
+  "routes": [{ "pattern": "mlcompetitionhub.mjyai.com", "custom_domain": true }]
+}
