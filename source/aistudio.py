@@ -1,31 +1,32 @@
 from datetime import datetime, timedelta
-from urllib import parse
 
 from curl_cffi import requests
 
 PLATFORM_NAME = 'AI Studio'
 
 
-def get_data():
-    url = 'https://aistudio.baidu.com/studio/match/list'
-    data = {
-        "p": 1,
-        "pageSize": 10,
-    }
+def parse_time(value):
+    if not value:
+        return None
+    for time_format in ('%Y-%m-%d %H:%M:%S', '%Y/%m/%d'):
+        try:
+            return datetime.strptime(value, time_format) + timedelta(hours=8)
+        except ValueError:
+            continue
+    raise ValueError('unrecognized time format: {}'.format(value))
 
-    headers = {'Content-Type': 'application/x-www-form-urlencoded'}
-    response = requests.post(url=url,
-                             data=parse.urlencode(data),
-                             headers=headers,
-                             impersonate="chrome",
-                             timeout=30)
+
+def get_data():
+    url = 'https://aistudio.baidu.com/studio/match/search?p=1&pageSize=10&matchType=1&matchStatus=1&orderBy=0'
+
+    response = requests.get(url=url, impersonate="chrome", timeout=30)
     content = response.json()
     competitions = content['result']['data']
 
     data = {'name': PLATFORM_NAME}
     cps = []
     for competition in competitions:
-        if int(competition['processCode']) == 4:
+        if int(competition.get('processCode', 0)) == 4:
             continue
         # 必须字段
         name = competition['matchName']
@@ -33,14 +34,9 @@ def get_data():
             competition['id'])
         description = competition['matchAbs']
 
-        deadline = competition['endTime']
-        FORMAT = "%Y/%m/%d"
-        deadline = datetime.strptime(deadline, FORMAT) + timedelta(hours=8)
-
-        start_time = competition['startTime']
-        start_time = datetime.strptime(start_time, FORMAT) + timedelta(hours=8)
-
-        reward = competition['reward']
+        deadline = parse_time(competition.get('endTime'))
+        start_time = parse_time(competition.get('startTime'))
+        reward = competition.get('reward', '')
 
         cp = {
             'name': name,
