@@ -3,6 +3,24 @@ from datetime import datetime, timedelta
 from curl_cffi import requests
 
 PLATFORM_NAME = 'heywhale和鲸（Kesci）'
+TIME_FORMAT = '%Y-%m-%dT%H:%M:%S.%fZ'
+
+
+def parse_time(value):
+    if value is None:
+        return None
+    return datetime.strptime(value, TIME_FORMAT) + timedelta(hours=8)
+
+
+def build_competition(competition, name, description=None):
+    return {
+        'name': name,
+        'url': 'https://www.kesci.com/home/competition/' + competition['_id'],
+        'description': description or name,
+        'deadline': parse_time(competition.get('EndDate')),
+        'reward': competition.get('DisplayLabel') or competition.get('Award', ''),
+        'start_time': parse_time(competition.get('StartDate')),
+    }
 
 
 def get_data():
@@ -15,82 +33,27 @@ def get_data():
     data = {'name': PLATFORM_NAME}
     cps = []
     for competition in competitions:
-        FORMAT = "%Y-%m-%dT%H:%M:%S.%fZ"
-
-        if 'IsSeriesCompetition' in competition:
-            childrenCompetitions = competition['childrenCompetitions']
+        if competition.get('IsSeriesCompetition'):
             parent_name = competition['Name']
-
-            for competition in childrenCompetitions:
-                if competition['DetailType'] != 'ALGORITHM':
-                    continue
-
-                name = parent_name + '——' + competition['Name']
-                url = 'https://www.kesci.com/home/competition/' + competition[
-                    '_id']
-                description = name
-
-                deadline = competition['EndDate']
-                if deadline is not None:
-                    deadline = datetime.strptime(deadline,
-                                                 FORMAT) + timedelta(hours=8)
-                else:
-                    deadline = None
-
-                start_time = competition['StartDate']
-                start_time = datetime.strptime(start_time,
-                                               FORMAT) + timedelta(hours=8)
-
-                if competition['DisplayLabel'] == '':
-                    reward = competition['Award']
-                else:
-                    reward = competition['DisplayLabel']
-
-                cp = {
-                    'name': name,
-                    'url': url,
-                    'description': description,
-                    'deadline': deadline,
-                    'reward': reward,
-                    'start_time': start_time,
-                }
-
-                cps.append(cp)
-        else:
-            if competition['DetailType'] != 'ALGORITHM':
-                continue
-
-            # 必须字段
-            name = competition['Name']
-            url = 'https://www.kesci.com/home/competition/' + competition['_id']
-            description = name
-
-            deadline = competition['EndDate']
-            if deadline is not None:
-                deadline = datetime.strptime(deadline,
-                                             FORMAT) + timedelta(hours=8)
+            children = competition.get('childrenCompetitions') or []
+            algorithm_children = [
+                c for c in children if c.get('DetailType') == 'ALGORITHM'
+            ]
+            if algorithm_children:
+                for child in algorithm_children:
+                    name = parent_name + '——' + child['Name']
+                    cps.append(build_competition(child, name))
             else:
-                deadline = None
+                # The list API no longer fills in childrenCompetitions for
+                # active series, so keep the series competition itself.
+                cps.append(build_competition(competition, parent_name))
+            continue
 
-            start_time = competition['StartDate']
-            start_time = datetime.strptime(start_time,
-                                           FORMAT) + timedelta(hours=8)
+        if competition.get('DetailType') != 'ALGORITHM':
+            continue
 
-            if competition['DisplayLabel'] == '':
-                reward = competition['Award']
-            else:
-                reward = competition['DisplayLabel']
+        cps.append(build_competition(competition, competition['Name']))
 
-            cp = {
-                'name': name,
-                'url': url,
-                'description': description,
-                'deadline': deadline,
-                'reward': reward,
-                'start_time': start_time,
-            }
-
-            cps.append(cp)
     data['competitions'] = cps
 
     return data
