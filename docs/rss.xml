@@ -3,12 +3,26 @@
     <generator>LogicJake</generator>
     <id>https://github.com/LogicJake/MLCompetitionHub</id>
     <title><![CDATA[MLCompetitionHub]]></title>
-    <updated>2026-12-30T23:35:56+08:00</updated>
+    <updated>2026-12-31T10:57:46+08:00</updated>
     <link href="https://www.logicjake.xyz/MLCompetitionHub"/>
     <author>
         <name><![CDATA[LogicJake]]></name>
     </author>
     
+    
+    <entry>
+        <id>https://aistudio.baidu.com/aistudio/competition/detail/1407</id>
+        <title><![CDATA[野生动物目标检测挑战赛]]></title>
+        
+        <updated>2025-10-14T20:55:20+08:00</updated>
+        
+        <link href="https://aistudio.baidu.com/aistudio/competition/detail/1407"/>
+        <summary>使用飞桨深度学习框架，在官方给定的数据集上，训练一个神经网络模型，使其能够具备三类野生动物的目标检测能力。</summary>
+        <content type="text/html" src="https://aistudio.baidu.com/aistudio/competition/detail/1407"><![CDATA[<h3>Description</h3>使用飞桨深度学习框架，在官方给定的数据集上，训练一个神经网络模型，使其能够具备三类野生动物的目标检测能力。<h3>Deadline: 2027-01-01T07:59:59+08:00</h3><h3>Reward: 神秘礼品</h3>]]></content>
+        <author>
+            <name><![CDATA[AI Studio]]></name>
+        </author>
+    </entry>
     
     
     
@@ -56,7 +70,263 @@
     
     
     
+    <entry>
+        <id>https://challenge.datacastle.cn/v3/cmptDetail.html?id=1198</id>
+        <title><![CDATA[基于生成式AI的“X”病毒中和抗体设计挑战赛]]></title>
+        
+        <updated>2026-04-01T00:00:00+08:00</updated>
+        
+        <link href="https://challenge.datacastle.cn/v3/cmptDetail.html?id=1198"/>
+        <summary>广州国家实验室第四届Bio-OS AI开源⼤赛</summary>
+        <content type="text/html" src="https://challenge.datacastle.cn/v3/cmptDetail.html?id=1198"><![CDATA[<h3>Description</h3>广州国家实验室第四届Bio-OS AI开源⼤赛<h3>Deadline: 2026-12-14T00:00:00+08:00</h3><h3>Reward: ¥150000</h3>]]></content>
+        <author>
+            <name><![CDATA[DC竞赛]]></name>
+        </author>
+    </entry>
     
+    <entry>
+        <id>https://challenge.datacastle.cn/v3/cmptDetail.html?id=1212</id>
+        <title><![CDATA[AI辅助抗体中和活性提升]]></title>
+        
+        <updated>2026-04-01T00:00:00+08:00</updated>
+        
+        <link href="https://challenge.datacastle.cn/v3/cmptDetail.html?id=1212"/>
+        <summary>广州国家实验室第四届Bio-OS AI开源⼤赛</summary>
+        <content type="text/html" src="https://challenge.datacastle.cn/v3/cmptDetail.html?id=1212"><![CDATA[<h3>Description</h3>广州国家实验室第四届Bio-OS AI开源⼤赛<h3>Deadline: 2026-12-14T00:00:00+08:00</h3><h3>Reward: ¥60000</h3>]]></content>
+        <author>
+            <name><![CDATA[DC竞赛]]></name>
+        </author>
+    </entry>
+    
+    <entry>
+        <id>https://challenge.datacastle.cn/v3/cmptDetail.html?id=845</id>
+        <title><![CDATA[2023（第四届）江西开放数据创新应用大赛]]></title>
+        
+        <updated>2023-10-10T00:00:00+08:00</updated>
+        
+        <link href="https://challenge.datacastle.cn/v3/cmptDetail.html?id=845"/>
+        <summary>本届大赛聚焦数字化热点场景和需求，联合省市多部门聚力打造江西数据赛事品牌和数据创新应用高地，吸引社会各界参与数据活动、分析数据规律、挖掘数据价值、创作数据产品、共享数据便利，共同推动数据开放流通和开发利用，为培育壮大数据要素创新主体，助力数字经济发展、优化升级营商环境作出贡献。
+本届大赛不仅是思维竞技的赛场，也是展现风采的舞台。无论您是数据分析专业人士，或是对数据有热情的爱好者，诚邀您的加入，用您的想法点亮创新的火花，共同推动江西数据事业高质量发展。</summary>
+        <content type="text/html" src="https://challenge.datacastle.cn/v3/cmptDetail.html?id=845"><![CDATA[<h3>Description</h3>本届大赛聚焦数字化热点场景和需求，联合省市多部门聚力打造江西数据赛事品牌和数据创新应用高地，吸引社会各界参与数据活动、分析数据规律、挖掘数据价值、创作数据产品、共享数据便利，共同推动数据开放流通和开发利用，为培育壮大数据要素创新主体，助力数字经济发展、优化升级营商环境作出贡献。
+本届大赛不仅是思维竞技的赛场，也是展现风采的舞台。无论您是数据分析专业人士，或是对数据有热情的爱好者，诚邀您的加入，用您的想法点亮创新的火花，共同推动江西数据事业高质量发展。<h3>Deadline: 2023-12-29T23:59:59+08:00</h3><h3>Reward: ￥155000</h3>]]></content>
+        <author>
+            <name><![CDATA[DC竞赛]]></name>
+        </author>
+    </entry>
+    
+    <entry>
+        <id>https://challenge.datacastle.cn/v3/cmptDetail.html?id=836</id>
+        <title><![CDATA[第四届厦门国际银行数创金融杯建模大赛]]></title>
+        
+        <updated>2023-09-15T00:00:00+08:00</updated>
+        
+        <link href="https://challenge.datacastle.cn/v3/cmptDetail.html?id=836"/>
+        <summary>在金融业中，纸质凭证是记录业务关键信息要素的重要载体。在实际业务场景中，凭证的类别多种多样，有手写、机打等多种类型，并存在错格、模糊、重叠等现象。利用先进的信息技术自动、高效、准确地抽取凭证内的信息，能够有效提升金融业凭证核验工作的效率，同时减少业务上的操作风险。本届竞赛将从真实场景和实际应用出发，以凭证信息抽取作为赛事主题，期待参赛选手们能在这些任务上相互切磋、共同进步。</summary>
+        <content type="text/html" src="https://challenge.datacastle.cn/v3/cmptDetail.html?id=836"><![CDATA[<h3>Description</h3>在金融业中，纸质凭证是记录业务关键信息要素的重要载体。在实际业务场景中，凭证的类别多种多样，有手写、机打等多种类型，并存在错格、模糊、重叠等现象。利用先进的信息技术自动、高效、准确地抽取凭证内的信息，能够有效提升金融业凭证核验工作的效率，同时减少业务上的操作风险。本届竞赛将从真实场景和实际应用出发，以凭证信息抽取作为赛事主题，期待参赛选手们能在这些任务上相互切磋、共同进步。<h3>Deadline: 2024-01-29T00:00:00+08:00</h3><h3>Reward: ￥380000</h3>]]></content>
+        <author>
+            <name><![CDATA[DC竞赛]]></name>
+        </author>
+    </entry>
+    
+    <entry>
+        <id>https://challenge.datacastle.cn/v3/cmptDetail.html?id=843</id>
+        <title><![CDATA[西南财经大学第二十届数据科学与统计建模竞赛]]></title>
+        
+        <updated>2023-10-18T12:00:00+08:00</updated>
+        
+        <link href="https://challenge.datacastle.cn/v3/cmptDetail.html?id=843"/>
+        <summary>为进一步培养学生创新精神和创造能力，鼓励学生运用数据科学方法、统计与机器学习模型解决实际经济问题，增强学生团队合作意识和动手能力,西南财经大学联合四川新网银行共同举办第二十届数据科学与统计建模竞赛。</summary>
+        <content type="text/html" src="https://challenge.datacastle.cn/v3/cmptDetail.html?id=843"><![CDATA[<h3>Description</h3>为进一步培养学生创新精神和创造能力，鼓励学生运用数据科学方法、统计与机器学习模型解决实际经济问题，增强学生团队合作意识和动手能力,西南财经大学联合四川新网银行共同举办第二十届数据科学与统计建模竞赛。<h3>Deadline: 2023-12-09T12:00:00+08:00</h3><h3>Reward: ¥60000</h3>]]></content>
+        <author>
+            <name><![CDATA[DC竞赛]]></name>
+        </author>
+    </entry>
+    
+    
+    
+    <entry>
+        <id>https://www.kaggle.com/c/novartis-breastcancer</id>
+        <title><![CDATA[Novartis - Breast Cancer Progression Prediction]]></title>
+        
+        <updated>2026-12-18T02:29:21+08:00</updated>
+        
+        <link href="https://www.kaggle.com/c/novartis-breastcancer"/>
+        <summary>Rank relative risk of earlier disease worsening from early clinical records</summary>
+        <content type="text/html" src="https://www.kaggle.com/c/novartis-breastcancer"><![CDATA[<h3>Description</h3>Rank relative risk of earlier disease worsening from early clinical records<h3>Deadline: 2027-03-19T07:59:00+08:00</h3><h3>Reward: 50000 USD</h3>]]></content>
+        <author>
+            <name><![CDATA[Kaggle]]></name>
+        </author>
+    </entry>
+    
+    <entry>
+        <id>https://www.kaggle.com/c/petfinder-ai-fur-good</id>
+        <title><![CDATA[PetFinder.my - AI Fur Good]]></title>
+        
+        <updated>2026-12-15T22:21:01+08:00</updated>
+        
+        <link href="https://www.kaggle.com/c/petfinder-ai-fur-good"/>
+        <summary>Use AI to help PetFinder.my, shelters, and rescuers fundraise online</summary>
+        <content type="text/html" src="https://www.kaggle.com/c/petfinder-ai-fur-good"><![CDATA[<h3>Description</h3>Use AI to help PetFinder.my, shelters, and rescuers fundraise online<h3>Deadline: 2027-03-01T07:59:59+08:00</h3><h3>Reward: 50000 USD</h3>]]></content>
+        <author>
+            <name><![CDATA[Kaggle]]></name>
+        </author>
+    </entry>
+    
+    <entry>
+        <id>https://www.kaggle.com/c/generalist-gaming-agent</id>
+        <title><![CDATA[Generalist Gaming Agent]]></title>
+        
+        <updated>2026-11-24T02:30:56+08:00</updated>
+        
+        <link href="https://www.kaggle.com/c/generalist-gaming-agent"/>
+        <summary>Build an agent that can play unfamiliar games</summary>
+        <content type="text/html" src="https://www.kaggle.com/c/generalist-gaming-agent"><![CDATA[<h3>Description</h3>Build an agent that can play unfamiliar games<h3>Deadline: 2027-03-02T07:59:00+08:00</h3><h3>Reward: 50000 USD</h3>]]></content>
+        <author>
+            <name><![CDATA[Kaggle]]></name>
+        </author>
+    </entry>
+    
+    <entry>
+        <id>https://www.kaggle.com/c/santa-2026</id>
+        <title><![CDATA[Santa 2026 - The Elf Calculator]]></title>
+        
+        <updated>2026-11-18T08:56:01+08:00</updated>
+        
+        <link href="https://www.kaggle.com/c/santa-2026"/>
+        <summary>Write arithmetic programs to build large target numbers from small starting values in the fewest steps</summary>
+        <content type="text/html" src="https://www.kaggle.com/c/santa-2026"><![CDATA[<h3>Description</h3>Write arithmetic programs to build large target numbers from small starting values in the fewest steps<h3>Deadline: 2027-01-29T07:59:00+08:00</h3><h3>Reward: 50000 USD</h3>]]></content>
+        <author>
+            <name><![CDATA[Kaggle]]></name>
+        </author>
+    </entry>
+    
+    <entry>
+        <id>https://www.kaggle.com/c/physical-engineerings-last-exam</id>
+        <title><![CDATA[Google - Agent Harness on Physical-Engineering's Last Exam]]></title>
+        
+        <updated>2026-11-10T03:19:06+08:00</updated>
+        
+        <link href="https://www.kaggle.com/c/physical-engineerings-last-exam"/>
+        <summary>Build autonomous agent harnesses to solve real-world structural, civil, electrical, and mechanical engineering tasks</summary>
+        <content type="text/html" src="https://www.kaggle.com/c/physical-engineerings-last-exam"><![CDATA[<h3>Description</h3>Build autonomous agent harnesses to solve real-world structural, civil, electrical, and mechanical engineering tasks<h3>Deadline: 2027-01-06T07:59:59+08:00</h3><h3>Reward: 400000 USD</h3>]]></content>
+        <author>
+            <name><![CDATA[Kaggle]]></name>
+        </author>
+    </entry>
+    
+    <entry>
+        <id>https://www.kaggle.com/c/google-verifiable-quantum-circuit-compilation</id>
+        <title><![CDATA[Google Quantum AI - Verifiable Quantum Circuit Compilation]]></title>
+        
+        <updated>2026-10-23T02:00:26+08:00</updated>
+        
+        <link href="https://www.kaggle.com/c/google-verifiable-quantum-circuit-compilation"/>
+        <summary>Reducing the resources required for quantum applications</summary>
+        <content type="text/html" src="https://www.kaggle.com/c/google-verifiable-quantum-circuit-compilation"><![CDATA[<h3>Description</h3>Reducing the resources required for quantum applications<h3>Deadline: 2027-01-21T07:59:00+08:00</h3><h3>Reward: 150000 USD</h3>]]></content>
+        <author>
+            <name><![CDATA[Kaggle]]></name>
+        </author>
+    </entry>
+    
+    <entry>
+        <id>https://www.kaggle.com/c/squares-in-squares</id>
+        <title><![CDATA[Squares in Squares]]></title>
+        
+        <updated>2026-10-22T05:00:04+08:00</updated>
+        
+        <link href="https://www.kaggle.com/c/squares-in-squares"/>
+        <summary>Find the smallest enclosing square for N unit squares</summary>
+        <content type="text/html" src="https://www.kaggle.com/c/squares-in-squares"><![CDATA[<h3>Description</h3>Find the smallest enclosing square for N unit squares<h3>Deadline: 2027-07-19T07:59:00+08:00</h3><h3>Reward: 50000 USD</h3>]]></content>
+        <author>
+            <name><![CDATA[Kaggle]]></name>
+        </author>
+    </entry>
+    
+    <entry>
+        <id>https://www.kaggle.com/c/name-that-llm</id>
+        <title><![CDATA[Name That LLM]]></title>
+        
+        <updated>2026-10-14T21:15:00+08:00</updated>
+        
+        <link href="https://www.kaggle.com/c/name-that-llm"/>
+        <summary>Identify the model behind the text</summary>
+        <content type="text/html" src="https://www.kaggle.com/c/name-that-llm"><![CDATA[<h3>Description</h3>Identify the model behind the text<h3>Deadline: 2027-01-15T07:59:00+08:00</h3><h3>Reward: 50000 USD</h3>]]></content>
+        <author>
+            <name><![CDATA[Kaggle]]></name>
+        </author>
+    </entry>
+    
+    <entry>
+        <id>https://www.kaggle.com/c/nfl-big-data-bowl-2027</id>
+        <title><![CDATA[NFL Big Data Bowl 2027]]></title>
+        
+        <updated>2026-10-07T03:43:47+08:00</updated>
+        
+        <link href="https://www.kaggle.com/c/nfl-big-data-bowl-2027"/>
+        <summary>Uncover non-obvious linkages between Combine sensor tracking and regular-season NFL game performance</summary>
+        <content type="text/html" src="https://www.kaggle.com/c/nfl-big-data-bowl-2027"><![CDATA[<h3>Description</h3>Uncover non-obvious linkages between Combine sensor tracking and regular-season NFL game performance<h3>Deadline: 2027-01-07T07:59:00+08:00</h3><h3>Reward: 100000 USD</h3>]]></content>
+        <author>
+            <name><![CDATA[Kaggle]]></name>
+        </author>
+    </entry>
+    
+    
+    
+    <entry>
+        <id>https://www.kesci.com/home/competition/6abcb6076e5beff2fc8c0ca6</id>
+        <title><![CDATA[2026全国大数据与计算智能挑战赛]]></title>
+        
+        <updated>2026-01-01T00:00:00+08:00</updated>
+        
+        <link href="https://www.kesci.com/home/competition/6abcb6076e5beff2fc8c0ca6"/>
+        <summary>2026全国大数据与计算智能挑战赛</summary>
+        <content type="text/html" src="https://www.kesci.com/home/competition/6abcb6076e5beff2fc8c0ca6"><![CDATA[<h3>Description</h3>2026全国大数据与计算智能挑战赛<h3>Deadline: 2027-01-31T00:00:00+08:00</h3><h3>Reward: 研究经费资助/证书</h3>]]></content>
+        <author>
+            <name><![CDATA[heywhale和鲸（Kesci）]]></name>
+        </author>
+    </entry>
+    
+    <entry>
+        <id>https://www.kesci.com/home/competition/689d8c7a80d6c9d2d57fbbc2</id>
+        <title><![CDATA[2025 X-GAME上海智能新能源汽车大数据竞赛]]></title>
+        
+        <updated>2025-08-20T14:27:00+08:00</updated>
+        
+        <link href="https://www.kesci.com/home/competition/689d8c7a80d6c9d2d57fbbc2"/>
+        <summary>2025 X-GAME上海智能新能源汽车大数据竞赛</summary>
+        <content type="text/html" src="https://www.kesci.com/home/competition/689d8c7a80d6c9d2d57fbbc2"><![CDATA[<h3>Description</h3>2025 X-GAME上海智能新能源汽车大数据竞赛<h3>Deadline: 2034-08-31T00:00:00+08:00</h3><h3>Reward: ¥ 128,000 + 荣誉证书</h3>]]></content>
+        <author>
+            <name><![CDATA[heywhale和鲸（Kesci）]]></name>
+        </author>
+    </entry>
+    
+    <entry>
+        <id>https://www.kesci.com/home/competition/68998e4b6f859c628c34b26d</id>
+        <title><![CDATA[东莞市2025年工业AI应用创新挑战“百景大赛”]]></title>
+        
+        <updated>2025-08-11T14:27:21+08:00</updated>
+        
+        <link href="https://www.kesci.com/home/competition/68998e4b6f859c628c34b26d"/>
+        <summary>东莞市2025年工业AI应用创新挑战“百景大赛”</summary>
+        <content type="text/html" src="https://www.kesci.com/home/competition/68998e4b6f859c628c34b26d"><![CDATA[<h3>Description</h3>东莞市2025年工业AI应用创新挑战“百景大赛”<h3>Deadline: 2034-08-31T00:00:00+08:00</h3><h3>Reward: 20万奖金池＋荣誉证书＋成果推广支持</h3>]]></content>
+        <author>
+            <name><![CDATA[heywhale和鲸（Kesci）]]></name>
+        </author>
+    </entry>
+    
+    <entry>
+        <id>https://www.kesci.com/home/competition/69c5fb0bacdef02a8876238a</id>
+        <title><![CDATA[2026 MinerU 数据智能与前沿语料挑战赛]]></title>
+        
+        <updated>2026-03-28T00:00:00+08:00</updated>
+        
+        <link href="https://www.kesci.com/home/competition/69c5fb0bacdef02a8876238a"/>
+        <summary>2026 MinerU 数据智能与前沿语料挑战赛</summary>
+        <content type="text/html" src="https://www.kesci.com/home/competition/69c5fb0bacdef02a8876238a"><![CDATA[<h3>Description</h3>2026 MinerU 数据智能与前沿语料挑战赛<h3>Deadline: 2028-05-21T00:00:00+08:00</h3><h3>Reward: ￥1,000,000 现金 +￥1,000,000 算力</h3>]]></content>
+        <author>
+            <name><![CDATA[heywhale和鲸（Kesci）]]></name>
+        </author>
+    </entry>
     
     
     
