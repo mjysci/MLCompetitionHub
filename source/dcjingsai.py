@@ -6,13 +6,12 @@ PLATFORM_NAME = 'DC竞赛'
 
 
 def parse_competition(competition):
-    if competition['rewardType'] != '奖金':
-        return
+    if competition.get('rewardType') != '奖金':
+        return None
     # 必须字段
     name = competition['cmptName']
     id = competition['id']
     url = 'https://challenge.datacastle.cn/v3/cmptDetail.html?id={}'.format(id)
-
 
     reward = competition['reward']
 
@@ -34,23 +33,12 @@ def get_data():
         deadline = datetime.strptime(competition['endTime'], FORMAT)
         start_time = datetime.strptime(competition['startTime'], FORMAT)
         
-        if competition['ztsList']:
-            for c in competition['ztsList']:
-                name, url, reward = parse_competition(
-                    c)
-                cp = {
-                    'name': name,
-                    'url': url,
-                    'description': description,
-                    'deadline': deadline,
-                    'reward': reward,
-                    'start_time': start_time,
-                }
-
-                cps.append(cp)
-        else:
-            name, url, reward = parse_competition(
-                competition)
+        items = competition['ztsList'] or [competition]
+        for c in items:
+            parsed = parse_competition(c)
+            if parsed is None:
+                continue
+            name, url, reward = parsed
             cp = {
                 'name': name,
                 'url': url,
