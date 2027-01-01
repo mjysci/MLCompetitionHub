@@ -3,70 +3,12 @@
     <generator>mjysci</generator>
     <id>https://github.com/mjysci/MLCompetitionHub</id>
     <title><![CDATA[MLCompetitionHub]]></title>
-    <updated>2026-12-31T23:48:24+08:00</updated>
+    <updated>2027-01-02T00:08:58+08:00</updated>
     <link href="https://mlcompetitionhub.mjyai.com/"/>
     <author>
         <name><![CDATA[mjysci]]></name>
     </author>
     
-    
-    <entry>
-        <id>https://aistudio.baidu.com/aistudio/competition/detail/1407</id>
-        <title><![CDATA[野生动物目标检测挑战赛]]></title>
-        
-        <updated>2025-10-14T20:55:20+08:00</updated>
-        
-        <link href="https://aistudio.baidu.com/aistudio/competition/detail/1407"/>
-        <summary>使用飞桨深度学习框架，在官方给定的数据集上，训练一个神经网络模型，使其能够具备三类野生动物的目标检测能力。</summary>
-        <content type="text/html" src="https://aistudio.baidu.com/aistudio/competition/detail/1407"><![CDATA[<h3>Description</h3>使用飞桨深度学习框架，在官方给定的数据集上，训练一个神经网络模型，使其能够具备三类野生动物的目标检测能力。<h3>Deadline: 2027-01-01T07:59:59+08:00</h3><h3>Reward: 神秘礼品</h3>]]></content>
-        <author>
-            <name><![CDATA[AI Studio]]></name>
-        </author>
-    </entry>
-    
-    
-    
-    <entry>
-        <id>https://www.biendata.xyz/competition/hgb-3/</id>
-        <title><![CDATA[Heterogeneous Graph Benchmark - Knowledge-aware Recommendation]]></title>
-        
-        <updated>2021-06-29T08:00:00+08:00</updated>
-        
-        <link href="https://www.biendata.xyz/competition/hgb-3/"/>
-        <summary>Heterogeneous Graph Benchmark - Knowledge-aware Recommendation</summary>
-        <content type="text/html" src="https://www.biendata.xyz/competition/hgb-3/"><![CDATA[<h3>Description</h3>Heterogeneous Graph Benchmark - Knowledge-aware Recommendation<h3>Deadline: 2030-06-30T08:00:00+08:00</h3><h3>Reward: Interst</h3>]]></content>
-        <author>
-            <name><![CDATA[biendata]]></name>
-        </author>
-    </entry>
-    
-    <entry>
-        <id>https://www.biendata.xyz/competition/hgb-2/</id>
-        <title><![CDATA[Heterogeneous Graph Benchmark - Link Prediction]]></title>
-        
-        <updated>2021-06-29T08:00:00+08:00</updated>
-        
-        <link href="https://www.biendata.xyz/competition/hgb-2/"/>
-        <summary>Heterogeneous Graph Benchmark - Link Prediction</summary>
-        <content type="text/html" src="https://www.biendata.xyz/competition/hgb-2/"><![CDATA[<h3>Description</h3>Heterogeneous Graph Benchmark - Link Prediction<h3>Deadline: 2030-06-30T08:00:00+08:00</h3><h3>Reward: Interst</h3>]]></content>
-        <author>
-            <name><![CDATA[biendata]]></name>
-        </author>
-    </entry>
-    
-    <entry>
-        <id>https://www.biendata.xyz/competition/hgb-1/</id>
-        <title><![CDATA[Heterogeneous Graph Benchmark - Node Classification]]></title>
-        
-        <updated>2021-06-28T08:00:00+08:00</updated>
-        
-        <link href="https://www.biendata.xyz/competition/hgb-1/"/>
-        <summary>Heterogeneous Graph Benchmark - Node Classification</summary>
-        <content type="text/html" src="https://www.biendata.xyz/competition/hgb-1/"><![CDATA[<h3>Description</h3>Heterogeneous Graph Benchmark - Node Classification<h3>Deadline: 2030-06-30T08:00:00+08:00</h3><h3>Reward: Interst</h3>]]></content>
-        <author>
-            <name><![CDATA[biendata]]></name>
-        </author>
-    </entry>
     
     
     
@@ -137,6 +79,62 @@
         <link href="https://challenge.datacastle.cn/v3/cmptDetail.html?id=843"/>
         <summary>为进一步培养学生创新精神和创造能力，鼓励学生运用数据科学方法、统计与机器学习模型解决实际经济问题，增强学生团队合作意识和动手能力,西南财经大学联合四川新网银行共同举办第二十届数据科学与统计建模竞赛。</summary>
         <content type="text/html" src="https://challenge.datacastle.cn/v3/cmptDetail.html?id=843"><![CDATA[<h3>Description</h3>为进一步培养学生创新精神和创造能力，鼓励学生运用数据科学方法、统计与机器学习模型解决实际经济问题，增强学生团队合作意识和动手能力,西南财经大学联合四川新网银行共同举办第二十届数据科学与统计建模竞赛。<h3>Deadline: 2023-12-09T12:00:00+08:00</h3><h3>Reward: ¥60000</h3>]]></content>
+        <author>
+            <name><![CDATA[DC竞赛]]></name>
+        </author>
+    </entry>
+    
+    <entry>
+        <id>https://challenge.datacastle.cn/v3/cmptDetail.html?id=698</id>
+        <title><![CDATA[OCR识别赛道]]></title>
+        
+        <updated>2022-06-24T18:00:00+08:00</updated>
+        
+        <link href="https://challenge.datacastle.cn/v3/cmptDetail.html?id=698"/>
+        <summary>6月24日，由天津市委网信办、天津市工业和信息化局、津南区人民政府、中国华录集团有限公司主办，北京易华录信息技术股份有限公司承办的“第六届世界智能大会·中国华录杯数据湖算法大赛”正式启动。本次大赛将以“收、存、治、用、易”为理念，着力于智慧城市业务中的真实应用场景，采用市政、消防、交通运输等行业领域真实数据进行赛事命题。</summary>
+        <content type="text/html" src="https://challenge.datacastle.cn/v3/cmptDetail.html?id=698"><![CDATA[<h3>Description</h3>6月24日，由天津市委网信办、天津市工业和信息化局、津南区人民政府、中国华录集团有限公司主办，北京易华录信息技术股份有限公司承办的“第六届世界智能大会·中国华录杯数据湖算法大赛”正式启动。本次大赛将以“收、存、治、用、易”为理念，着力于智慧城市业务中的真实应用场景，采用市政、消防、交通运输等行业领域真实数据进行赛事命题。<h3>Deadline: 2023-02-26T00:00:00+08:00</h3><h3>Reward: ¥55000</h3>]]></content>
+        <author>
+            <name><![CDATA[DC竞赛]]></name>
+        </author>
+    </entry>
+    
+    <entry>
+        <id>https://challenge.datacastle.cn/v3/cmptDetail.html?id=700</id>
+        <title><![CDATA[企业安全风险评估赛道]]></title>
+        
+        <updated>2022-06-24T18:00:00+08:00</updated>
+        
+        <link href="https://challenge.datacastle.cn/v3/cmptDetail.html?id=700"/>
+        <summary>6月24日，由天津市委网信办、天津市工业和信息化局、津南区人民政府、中国华录集团有限公司主办，北京易华录信息技术股份有限公司承办的“第六届世界智能大会·中国华录杯数据湖算法大赛”正式启动。本次大赛将以“收、存、治、用、易”为理念，着力于智慧城市业务中的真实应用场景，采用市政、消防、交通运输等行业领域真实数据进行赛事命题。</summary>
+        <content type="text/html" src="https://challenge.datacastle.cn/v3/cmptDetail.html?id=700"><![CDATA[<h3>Description</h3>6月24日，由天津市委网信办、天津市工业和信息化局、津南区人民政府、中国华录集团有限公司主办，北京易华录信息技术股份有限公司承办的“第六届世界智能大会·中国华录杯数据湖算法大赛”正式启动。本次大赛将以“收、存、治、用、易”为理念，着力于智慧城市业务中的真实应用场景，采用市政、消防、交通运输等行业领域真实数据进行赛事命题。<h3>Deadline: 2023-02-26T00:00:00+08:00</h3><h3>Reward: ¥55000</h3>]]></content>
+        <author>
+            <name><![CDATA[DC竞赛]]></name>
+        </author>
+    </entry>
+    
+    <entry>
+        <id>https://challenge.datacastle.cn/v3/cmptDetail.html?id=701</id>
+        <title><![CDATA[应用赛道]]></title>
+        
+        <updated>2022-06-24T18:00:00+08:00</updated>
+        
+        <link href="https://challenge.datacastle.cn/v3/cmptDetail.html?id=701"/>
+        <summary>6月24日，由天津市委网信办、天津市工业和信息化局、津南区人民政府、中国华录集团有限公司主办，北京易华录信息技术股份有限公司承办的“第六届世界智能大会·中国华录杯数据湖算法大赛”正式启动。本次大赛将以“收、存、治、用、易”为理念，着力于智慧城市业务中的真实应用场景，采用市政、消防、交通运输等行业领域真实数据进行赛事命题。</summary>
+        <content type="text/html" src="https://challenge.datacastle.cn/v3/cmptDetail.html?id=701"><![CDATA[<h3>Description</h3>6月24日，由天津市委网信办、天津市工业和信息化局、津南区人民政府、中国华录集团有限公司主办，北京易华录信息技术股份有限公司承办的“第六届世界智能大会·中国华录杯数据湖算法大赛”正式启动。本次大赛将以“收、存、治、用、易”为理念，着力于智慧城市业务中的真实应用场景，采用市政、消防、交通运输等行业领域真实数据进行赛事命题。<h3>Deadline: 2023-02-26T00:00:00+08:00</h3><h3>Reward: ¥55000</h3>]]></content>
+        <author>
+            <name><![CDATA[DC竞赛]]></name>
+        </author>
+    </entry>
+    
+    <entry>
+        <id>https://challenge.datacastle.cn/v3/cmptDetail.html?id=844</id>
+        <title><![CDATA[2023 深圳国际金融科技大赛—西丽湖金融科技大学生挑战赛]]></title>
+        
+        <updated>2023-10-16T00:00:00+08:00</updated>
+        
+        <link href="https://challenge.datacastle.cn/v3/cmptDetail.html?id=844"/>
+        <summary>本届大赛倾力打造人工智能、区块链、金融产品经理三大赛道，多维挖掘高校学生的优秀金融科技创新成果。三个赛道将分别角逐出 10 支队伍进行最终的巅峰对决，深圳市地方金融监督管理局、深圳市福田区人民政府、深圳市南山区人民政府、深圳大学、微众银行、深圳香蜜湖国际金融科技研究院等多方将再次合力，共同打造一场精彩纷呈的金融科技赛事，将为获奖队伍提供超过 69 万元人民币的赛事奖金，以激励高校人才持续积极投入到金融科技创新事业中！</summary>
+        <content type="text/html" src="https://challenge.datacastle.cn/v3/cmptDetail.html?id=844"><![CDATA[<h3>Description</h3>本届大赛倾力打造人工智能、区块链、金融产品经理三大赛道，多维挖掘高校学生的优秀金融科技创新成果。三个赛道将分别角逐出 10 支队伍进行最终的巅峰对决，深圳市地方金融监督管理局、深圳市福田区人民政府、深圳市南山区人民政府、深圳大学、微众银行、深圳香蜜湖国际金融科技研究院等多方将再次合力，共同打造一场精彩纷呈的金融科技赛事，将为获奖队伍提供超过 69 万元人民币的赛事奖金，以激励高校人才持续积极投入到金融科技创新事业中！<h3>Deadline: 2023-12-18T00:00:00+08:00</h3><h3>Reward: ￥690,000</h3>]]></content>
         <author>
             <name><![CDATA[DC竞赛]]></name>
         </author>
@@ -359,24 +357,6 @@
     </entry>
     
     <entry>
-        <id>https://tianchi.aliyun.com/competition/entrance/532510/introduction</id>
-        <title><![CDATA[知乎知学堂大模型挑战赛：大模型复杂表格识别与内容理解(赛季 2)]]></title>
-        
-        <updated>2026-08-07T00:00:00+08:00</updated>
-        
-        <link href="https://tianchi.aliyun.com/competition/entrance/532510/introduction"/>
-        <summary>本赛题面向图片和 PDF 文件中的复杂表格识别与内容理解。参赛者需要读取
-题目清单，识别目标文档中的表格结构和表格内容，并完成结构恢复、内容提取
-或简单推理计算，最终提交可自动评分的 Excel 结果文件。</summary>
-        <content type="text/html" src="https://tianchi.aliyun.com/competition/entrance/532510/introduction"><![CDATA[<h3>Description</h3>本赛题面向图片和 PDF 文件中的复杂表格识别与内容理解。参赛者需要读取
-题目清单，识别目标文档中的表格结构和表格内容，并完成结构恢复、内容提取
-或简单推理计算，最终提交可自动评分的 Excel 结果文件。<h3>Deadline: 2026-12-31T23:59:59+08:00</h3><h3>Reward: ￥20000</h3>]]></content>
-        <author>
-            <name><![CDATA[天池]]></name>
-        </author>
-    </entry>
-    
-    <entry>
         <id>https://tianchi.aliyun.com/competition/entrance/532515/introduction</id>
         <title><![CDATA[OpenLET 具身智能挑战赛(赛季 1)]]></title>
         
@@ -491,34 +471,6 @@
     </entry>
     
     <entry>
-        <id>https://zindi.africa/competitions/hotosm-african-highway-segmentation</id>
-        <title><![CDATA[HOTOSM African Highway Segmentation Challenge]]></title>
-        
-        <updated>2026-11-18T00:00:00+08:00</updated>
-        
-        <link href="https://zindi.africa/competitions/hotosm-african-highway-segmentation"/>
-        <summary></summary>
-        <content type="text/html" src="https://zindi.africa/competitions/hotosm-african-highway-segmentation"><![CDATA[<h3>Description</h3><h3>Deadline: 2026-12-14T07:59:00+08:00</h3><h3>Reward: $2 500 USD</h3>]]></content>
-        <author>
-            <name><![CDATA[ZINDI]]></name>
-        </author>
-    </entry>
-    
-    <entry>
-        <id>https://zindi.africa/competitions/french-embassy-underwater-vessel-noise-challenge</id>
-        <title><![CDATA[Underwater Vessel Noise Challenge by the French Embassy in South Africa]]></title>
-        
-        <updated>2026-10-16T20:00:00+08:00</updated>
-        
-        <link href="https://zindi.africa/competitions/french-embassy-underwater-vessel-noise-challenge"/>
-        <summary></summary>
-        <content type="text/html" src="https://zindi.africa/competitions/french-embassy-underwater-vessel-noise-challenge"><![CDATA[<h3>Description</h3><h3>Deadline: 2026-12-14T07:59:00+08:00</h3><h3>Reward: $5 000 USD</h3>]]></content>
-        <author>
-            <name><![CDATA[ZINDI]]></name>
-        </author>
-    </entry>
-    
-    <entry>
         <id>https://zindi.africa/competitions/frugal-tonal-asr-challenge-for-fongbe</id>
         <title><![CDATA[BENIN Fongbe Tonal ASR Challenge]]></title>
         
@@ -533,6 +485,20 @@
     </entry>
     
     <entry>
+        <id>https://zindi.africa/competitions/hotosm-african-highway-segmentation</id>
+        <title><![CDATA[HOTOSM African Highway Segmentation Challenge]]></title>
+        
+        <updated>2026-11-18T00:00:00+08:00</updated>
+        
+        <link href="https://zindi.africa/competitions/hotosm-african-highway-segmentation"/>
+        <summary></summary>
+        <content type="text/html" src="https://zindi.africa/competitions/hotosm-african-highway-segmentation"><![CDATA[<h3>Description</h3><h3>Deadline: 2026-12-14T07:59:00+08:00</h3><h3>Reward: $2 500 USD</h3>]]></content>
+        <author>
+            <name><![CDATA[ZINDI]]></name>
+        </author>
+    </entry>
+    
+    <entry>
         <id>https://zindi.africa/competitions/dischem-product-data-entichment-challenge</id>
         <title><![CDATA[Dis-Chem Product Data Enrichment Challenge]]></title>
         
@@ -541,6 +507,20 @@
         <link href="https://zindi.africa/competitions/dischem-product-data-entichment-challenge"/>
         <summary></summary>
         <content type="text/html" src="https://zindi.africa/competitions/dischem-product-data-entichment-challenge"><![CDATA[<h3>Description</h3><h3>Deadline: 2026-12-14T07:59:00+08:00</h3><h3>Reward: $5 000 USD</h3>]]></content>
+        <author>
+            <name><![CDATA[ZINDI]]></name>
+        </author>
+    </entry>
+    
+    <entry>
+        <id>https://zindi.africa/competitions/french-embassy-underwater-vessel-noise-challenge</id>
+        <title><![CDATA[Underwater Vessel Noise Challenge by the French Embassy in South Africa]]></title>
+        
+        <updated>2026-10-16T20:00:00+08:00</updated>
+        
+        <link href="https://zindi.africa/competitions/french-embassy-underwater-vessel-noise-challenge"/>
+        <summary></summary>
+        <content type="text/html" src="https://zindi.africa/competitions/french-embassy-underwater-vessel-noise-challenge"><![CDATA[<h3>Description</h3><h3>Deadline: 2026-12-14T07:59:00+08:00</h3><h3>Reward: $5 000 USD</h3>]]></content>
         <author>
             <name><![CDATA[ZINDI]]></name>
         </author>

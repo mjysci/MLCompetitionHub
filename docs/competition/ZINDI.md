@@ -50,22 +50,6 @@ Deadline: 2026-12-14T12:59:00+0800
 Reward: $40 000 USD  
 
 
-## HOTOSM African Highway Segmentation Challenge
-
-Link: https://zindi.africa/competitions/hotosm-african-highway-segmentation  
-Description:   
-Deadline: 2026-12-14T07:59:00+0800  
-Reward: $2 500 USD  
-
-
-## Underwater Vessel Noise Challenge by the French Embassy in South Africa
-
-Link: https://zindi.africa/competitions/french-embassy-underwater-vessel-noise-challenge  
-Description:   
-Deadline: 2026-12-14T07:59:00+0800  
-Reward: $5 000 USD  
-
-
 ## BENIN Fongbe Tonal ASR Challenge
 
 Link: https://zindi.africa/competitions/frugal-tonal-asr-challenge-for-fongbe  
@@ -74,9 +58,25 @@ Deadline: 2026-12-14T07:59:00+0800
 Reward: $5 000 USD  
 
 
+## HOTOSM African Highway Segmentation Challenge
+
+Link: https://zindi.africa/competitions/hotosm-african-highway-segmentation  
+Description:   
+Deadline: 2026-12-14T07:59:00+0800  
+Reward: $2 500 USD  
+
+
 ## Dis-Chem Product Data Enrichment Challenge
 
 Link: https://zindi.africa/competitions/dischem-product-data-entichment-challenge  
+Description:   
+Deadline: 2026-12-14T07:59:00+0800  
+Reward: $5 000 USD  
+
+
+## Underwater Vessel Noise Challenge by the French Embassy in South Africa
+
+Link: https://zindi.africa/competitions/french-embassy-underwater-vessel-noise-challenge  
 Description:   
 Deadline: 2026-12-14T07:59:00+0800  
 Reward: $5 000 USD  
